@@ -1,0 +1,6 @@
+{
+  "name": "CodeForge",
+  "description": "An on-device coding studio and multi-language compiler that runs ForgeScript, Python, JavaScript, and SQL snippets directly on your Android device with a bytecode VM inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

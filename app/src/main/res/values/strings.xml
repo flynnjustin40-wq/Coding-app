@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">CodeForge</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_snippets">Snippets</string>
+    <string name="nav_history">Runs &amp; Setup</string>
+    <string name="action_run">Run</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_save">Save</string>
+    <string name="action_new_snippet">New Snippet</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="tab_console">Console</string>
+    <string name="tab_stdin">Stdin</string>
+    <string name="tab_inspector">Compiler</string>
+    <string name="tab_problems">Problems</string>
+    <string name="cd_run_code">Run code on device</string>
+    <string name="cd_save_snippet">Save snippet</string>
+    <string name="cd_select_language">Select programming language</string>
+    <string name="cd_clear_output">Clear console output</string>
+    <string name="cd_copy_output">Copy console output</string>
+    <string name="cd_toggle_panel">Toggle output panel</string>
+    <string name="cd_delete_snippet">Delete snippet</string>
+    <string name="cd_duplicate_snippet">Duplicate snippet</string>
+</resources>
